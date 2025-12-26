@@ -1,0 +1,49 @@
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ mkdir Countries
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ cd Countries
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/Countries$ touch Egypt.txt Lebanon.txt Oman.txt Germany.txt France.txt
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/Countries$ mkdir Cities
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/Countries$ cd Cities
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/Countries/Cities$ ls
+Cairo.txt  Paris.txt  Roma.txt
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/Countries/Cities$ cd ..
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/Countries$ chmod 650 Egypt.txt
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/Countries$ chmod 650 Lebanon.txt
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/Countries$ chmod 650 Oman.txt
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/Countries$ ls -l
+total 4
+drwxrwxr-x 2 hossam hossam 4096 Jul  1 15:25 Cities
+-rw-r-x--- 1 hossam hossam    0 Jul  1 15:23 Egypt.txt
+-rw-rw-r-- 1 hossam hossam    0 Jul  1 15:23 France.txt
+-rw-rw-r-- 1 hossam hossam    0 Jul  1 15:23 Germany.txt
+-rw-r-x--- 1 hossam hossam    0 Jul  1 15:23 Lebanon.txt
+-rw-r-x--- 1 hossam hossam    0 Jul  1 15:23 Oman.txt
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/Countries$ useradd arab
+useradd: user 'arab' already exists
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/Countries$ sudo userdel arab
+[sudo] password for hossam: 
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/Countries$ sudo userdel europe
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/Countries$ useradd arab
+useradd: Permission denied.
+useradd: cannot lock /etc/passwd; try again later.
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/Countries$ sudo useradd arab
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/Countries$ sudo useradd europe
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/Countries$ chown -R arab Egypt.txt
+chown: changing ownership of 'Egypt.txt': Operation not permitted
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/Countries$ sudo chown -R arab Egypt.txt
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/Countries$ sudo chown -R arab Lebanon.txt
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/Countries$ sudo chown -R arab Oman.txt
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/Countries$ sudo chown -R europe Germany.txt
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/Countries$ sudo chown -R europe France.txt
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/Countries$ sudo groupadd schengen
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/Countries$ sudo chgrp schengen Germany.txt
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/Countries$ sudo chgrp schengen France.txt
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/Countries$ ls -l
+total 4
+drwxrwxr-x 2 hossam hossam   4096 Jul  1 15:25 Cities
+-rw-r-x--- 1 arab   hossam      0 Jul  1 15:23 Egypt.txt
+-rw-rw-r-- 1 europe schengen    0 Jul  1 15:23 France.txt
+-rw-rw-r-- 1 europe schengen    0 Jul  1 15:23 Germany.txt
+-rw-r-x--- 1 arab   hossam      0 Jul  1 15:23 Lebanon.txt
+-rw-r-x--- 1 arab   hossam      0 Jul  1 15:23 Oman.txt
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/Countries$ 
+

@@ -1,0 +1,13 @@
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~$ cd Learning
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning$ cd swe
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ mkdir my_project
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ cd my_project
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/my_project$ pwd
+/home/hossam/Learning/swe/my_project
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/my_project$ mkdir src
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/my_project$ ls
+src
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/my_project$ cd src
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/my_project/src$ cd ..
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/my_project$ rmdir src
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/my_project$ ls

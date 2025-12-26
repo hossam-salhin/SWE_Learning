@@ -1,0 +1,78 @@
+ossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~$ mkdir Learning
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~$ ls
+Desktop    Downloads  Music     Public  Templates
+Documents  Learning   Pictures  snap    Videos
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~$ cd Learning
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning$ mkdir swe
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning$ ls
+swe
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning$ cd swe
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ cd
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~$ pwd
+/home/hossam
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~$ ls
+Desktop    Downloads  Music     Public  Templates
+Documents  Learning   Pictures  snap    Videos
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~$ cd Learning
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning$ cd swe
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ mkdir test
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ ls
+test
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ rmdir test
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ ls
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ thatis rmdir
+Command 'thatis' not found, did you mean:
+  command 'whatis' from deb man-db (2.12.0-1)
+Try: sudo apt install <deb name>
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ whatis mkdir
+mkdir (1)            - make directories
+mkdir (2)            - create a directory
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ 
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ man rmdir
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ ls
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ mkdir test
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/test$ touch learn.txt
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/test$ ls
+learn.txt
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/test$ cd swe
+bash: cd: swe: No such file or directory
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/test$ cd..
+cd..: command not found
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/test$ man cd
+No manual entry for cd
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/test$ cd --
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~$ ~/Learning/swe/
+bash: /home/hossam/Learning/swe/: Is a directory
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~$ ~/Learning/swe
+bash: /home/hossam/Learning/swe: Is a directory
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~$ ^C
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~$ ~/home/hossam/Learning/swe
+bash: /home/hossam/home/hossam/Learning/swe: No such file or directory
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~$ ~/home/hossam/Learning/swe/
+bash: /home/hossam/home/hossam/Learning/swe/: No such file or directory
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~$ cd learning
+bash: cd: learning: No such file or directory
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~$ cd Learning
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning$ cd swe
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ ls
+test
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ rmdir test
+rmdir: failed to remove 'test': Directory not empty
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ man rm
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ rm -r test
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ ls
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ nano Hello.cpp
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ ls
+Hello.cpp
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ mkdir test
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ ls
+Hello.cpp  test
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ cp Hello.cpp test
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ ls
+Hello.cpp  test
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ cd test
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/test$ ls
+Hello.cpp
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe/test$ cd ..
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning/swe$ cd ../
+hossam@hossam-HP-ENVY-x360-Convertible-15-bp1xx:~/Learning$ 
